@@ -1,0 +1,28 @@
+{
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "package.json": "package-lock.json, .npmrc, .nvmrc",
+    "tsconfig.json": "tsconfig.*.json",
+    ".env": ".env.*, .env.example",
+    "next.config.*": "next-env.d.ts",
+    ".prettierrc": ".prettierignore, prettier.config.*",
+    "eslint.config.*": ".eslintignore",
+    "vitest.config.*": "playwright.config.*",
+    "CLAUDE.md": "ARCHITECTURE.md, WORKFLOW.md",
+    "README.md": "CONTRIBUTING.md, CODE_OF_CONDUCT.md, COMMANDS-REFERENCE.md"
+  },
+  "files.exclude": {
+    "**/.git": true,
+    "**/.next": true,
+    "**/node_modules": true,
+    "**/.DS_Store": true
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}
