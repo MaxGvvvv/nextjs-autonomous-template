@@ -1,0 +1,36 @@
+{
+  "specify": {
+    "maxIterations": 20,
+    "maxCost": 10.0,
+    "maxTime": 30,
+    "maxParallelAgents": 2,
+    "maxTaskRetries": 3,
+    "maxValidationRetries": 3
+  },
+  "specifyAuto": {
+    "maxIterations": 25,
+    "maxCost": 15.0,
+    "maxTime": 45,
+    "maxParallelAgents": 2,
+    "maxTaskRetries": 3,
+    "maxValidationRetries": 3,
+    "checkpointFrequency": 5,
+    "autoContinueTimeout": 10,
+    "budgetWarningThreshold": 0.75
+  },
+  "bugfix": {
+    "maxIterations": 10,
+    "maxCost": 5.0,
+    "maxTime": 15,
+    "maxParallelAgents": 2,
+    "maxTaskRetries": 3
+  },
+  "security": {
+    "maxIterations": 30,
+    "maxCost": 20.0,
+    "maxTime": 60,
+    "maxParallelAgents": 2,
+    "maxTaskRetries": 2,
+    "alwaysUseOpusForCritical": true
+  }
+}
